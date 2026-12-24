@@ -1,0 +1,30 @@
+# Build output and installed dependencies
+**/node_modules/
+frontend/dist/
+backend/target/
+frontend/orgflow/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+**/application-local.properties
+**/application-secrets.properties
+**/application-*.properties
+
+# Logs and local databases
+*.log
+logs/
+*.sqlite
+*.db
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.settings/
+*.iml
+*.classpath
+*.project
+*.factorypath
+.DS_Store
+Thumbs.db
